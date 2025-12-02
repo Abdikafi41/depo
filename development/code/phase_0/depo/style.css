@@ -1,0 +1,268 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #eef7f7;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  background-image: url(img/community.jpg);
+  background-repeat: no-repeat;
+  
+  
+  
+
+}
+.hero{
+  
+}
+
+/* NAVBAR */
+nav {
+  background: linear-gradient(90deg, #00838f, #00a8b5);
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav h1 {
+  color: #fff;
+  font-size: 28px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 17px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background: rgba(255, 255, 255, 0.25);
+  color: #e2fffd;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 75vh;
+  background: url('../images/health-bg.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  color: white;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+.hero h2 {
+  font-size: 50px;
+  text-shadow: 0 0 12px #000;
+  z-index: 2;
+  animation: fadeDown 1.3s ease;
+}
+
+.hero p {
+  font-size: 20px;
+  width: 60%;
+  text-shadow: 0 0 10px #000;
+  z-index: 2;
+  margin-top: 10px;
+  animation: fadeUp 1.5s ease;
+}
+
+.hero a {
+  margin-top: 25px;
+  padding: 14px 30px;
+  background: #00b8c2;
+  color: #eaffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 18px;
+  transition: 0.3s;
+  z-index: 2;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.hero a:hover {
+  background: #008e97;
+  transform: translateY(-3px);
+}
+
+/* ANIMATIONS */
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* PAGE HEADERS */
+.page-header {
+  background: linear-gradient(90deg, #00838f, #00b5c7);
+  padding: 35px;
+  text-align: center;
+  color: white;
+  margin-bottom: 25px;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* CONTAINER */
+.container {
+  width: 85%;
+  margin: auto;
+  padding: 25px 0;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.09);
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+
+.card:hover{
+  background:#e0fbfc;
+    transform: scale(1.05)
+
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+
+}
+.grid:hover{
+  
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  background: #006974;
+  color: #fff;
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+  border-radius: 14px 14px 0 0;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.10);
+}
+
+footer p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+/* CONTACT PAGE */
+.contact {
+  padding: 50px 20px;
+  background: #f4f9f9;
+}
+
+.contact h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 32px;
+  color: #00838f;
+}
+
+.contact p {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.contact-info {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.contact-info h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  color: #006f79;
+}
+
+.contact-form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.btn {
+  padding: 12px;
+  background: #00838f;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #006f79;
+}
+
